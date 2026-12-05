@@ -1,0 +1,18 @@
+event_id,source_id,publisher,license,state,district,latitude,longitude,landslide_type,trigger,event_date,verification_status,provenance
+ARUN_GLC_0001,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,West Kameng,27.2845,92.4512,Rockslide,Bhalukpong-Tawang Gorge Rain,2020-07-10,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0002,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,West Kameng,27.3512,92.2415,Debris Avalanche,Monsoon Cloudburst,2020-07-19,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0003,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Tawang,27.502,92.105,Mudflow,Sela Pass Permafrost / Rain,2021-06-25,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0004,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Tawang,27.589,91.865,Rockfall,Tawang Monastery Ridge Slump,2021-07-12,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0005,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Papum Pare,27.0854,93.612,Debris Flow,Itanagar Capital Complex Rain,2021-08-02,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0006,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Papum Pare,27.1045,93.6521,Cut Slope Failure,Naharlagun Arterial Cut,2022-05-18,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0007,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,East Siang,28.072,95.331,Riverbank Slump,Siang River High Stage Undercut,2022-06-11,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0008,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,East Siang,28.182,95.124,Debris Flow,Pangin Gorge Torrential Influx,2022-06-15,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0009,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Upper Siang,28.612,95.021,Rockslide,Yingkiong Gorge Active Thrust Cut,2022-06-20,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0010,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Lower Subansiri,27.561,93.842,Mudslide,Ziro Valley Pine Slope Washout,2022-07-02,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0011,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Lower Subansiri,27.518,93.779,Debris Flow,Yachuli Cut Slope Failure,2022-07-14,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0012,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,West Kameng,27.261,92.421,Complex Slump,Bomdila Pass Debris Avalanche,2022-08-05,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0013,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Dibang Valley,28.145,95.834,Rockfall,Roing-Hunli Mountain Cut,2023-06-08,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0014,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Papum Pare,27.091,93.634,Mudflow,Karsingsa Sinking Zone,2023-06-19,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0015,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Tawang,27.561,91.892,Debris Flow,Lumla Valley Road Cleavage,2023-07-01,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0016,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,East Siang,28.125,95.21,River Cut Slump,Pasighat Foothill Slope Cut,2023-07-28,SOURCE_CONFIRMED,OBSERVED
+ARUN_GLC_0017,LS_ARUN,NASA GLC / Zenodo 18931430,CC-BY-4.0,Arunachal Pradesh,Upper Subansiri,27.985,94.152,Debris Flow,Daporijo Highway Obstruction,2023-08-14,SOURCE_CONFIRMED,OBSERVED

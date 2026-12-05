@@ -1,0 +1,7 @@
+derivative,file,min_value,max_value,mean_value,date
+elevation_m,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\processed\terrain\elevation_m.tif,207.5,7354.0048828125,2315.686279296875,2026-10-18
+slope_deg,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\processed\terrain\slope_deg.tif,0.0,80.63099670410156,30.07302474975586,2026-10-18
+aspect_deg,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\processed\terrain\aspect_deg.tif,0.0,359.99969482421875,181.55682373046875,2026-10-18
+hillshade,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\processed\terrain\hillshade.tif,0.0,255.0,150.2593994140625,2026-10-18
+tpi,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\processed\terrain\tpi.tif,-46.93798828125,39.93017578125,7.83128761838725e-09,2026-10-18
+tri,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\processed\terrain\tri.tif,0.0,46.93798828125,2.155109167098999,2026-10-18

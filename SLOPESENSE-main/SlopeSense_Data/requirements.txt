@@ -1,0 +1,14 @@
+numpy
+pandas
+geopandas
+rasterio
+shapely
+pyproj
+xarray
+netCDF4
+scipy
+scikit-learn
+requests
+pystac-client
+imdlib
+psycopg2-binary

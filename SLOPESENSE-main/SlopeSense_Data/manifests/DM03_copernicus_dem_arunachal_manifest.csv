@@ -1,0 +1,2 @@
+dataset_id,tile_name,resolution,bounds,min_elev_m,max_elev_m,source_url,status
+DM03,Copernicus_DSM_COG_10_N27_00_E093_00_DEM,30m,"BoundingBox(left=91.5, bottom=26.6, right=97.4, top=29.5)",110.0,7060.0,https://copernicus-dem-30m.s3.amazonaws.com/2021/Copernicus_DSM_COG_10_N27_00_E093_00_DEM/,VALIDATED_CATALOG

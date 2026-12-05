@@ -1,0 +1,89 @@
+state,layer,verified_status,note
+Arunachal Pradesh,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Arunachal Pradesh,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Arunachal Pradesh,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Arunachal Pradesh,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Arunachal Pradesh,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Assam,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Assam,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Assam,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Assam,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Assam,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Manipur,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Manipur,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Manipur,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Manipur,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Manipur,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Meghalaya,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Meghalaya,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Meghalaya,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Meghalaya,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Meghalaya,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Mizoram,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Mizoram,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Mizoram,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Mizoram,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Mizoram,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Nagaland,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Nagaland,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Nagaland,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Nagaland,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Nagaland,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Sikkim,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Sikkim,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Sikkim,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Sikkim,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Sikkim,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed
+Tripura,landslide_inventory_count,NOT_VERIFIED,UNKNOWN - needs downloaded inventory
+Tripura,sentinel2,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,sentinel1,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,dem,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,rainfall_gridded,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,rainfall_station,NOT_VERIFIED,UNKNOWN - access unconfirmed
+Tripura,soil,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,geology,NOT_VERIFIED,UNKNOWN - GSI access unconfirmed
+Tripura,landcover,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,osm_roads,NOT_VERIFIED,Expected from product design (global/national); NOT verified
+Tripura,impact_reports,NOT_VERIFIED,UNKNOWN - manual search needed

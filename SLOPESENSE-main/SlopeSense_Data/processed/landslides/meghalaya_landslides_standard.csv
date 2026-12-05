@@ -1,0 +1,21 @@
+event_id,source_id,publisher,license,state,district,latitude,longitude,landslide_type,trigger,event_date,verification_status,provenance
+MEGH_GLC_0001,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.2741,91.7323,Debris Flow,Monsoon Torrential Rain,2020-06-26,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0002,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.3054,91.7162,Mudslide,Continuous Saturated Downpour,2020-07-14,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0003,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.3218,91.7289,Rockfall,Gorge Undercutting & Rain,2021-06-18,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0004,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.3412,91.751,Debris Slide,Extreme Precipitation (Sohra),2021-07-02,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0005,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.4089,91.8654,Rotational Slide,Highway Widening Cut Failure,2021-08-11,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0006,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.5682,91.8845,Debris Flow,Heavy Monsoon Inundation,2022-06-15,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0007,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.534,91.821,Mudslide,Slope Surcharging,2022-06-17,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0008,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,Ri-Bhoi,25.6612,91.9023,Cut Slope Collapse,NH-06 Monsoon Saturation,2022-06-18,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0009,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,Ri-Bhoi,25.9015,91.8741,Debris Flow,Continuous Hill Torrent,2022-06-19,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0010,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,West Khasi Hills,25.518,91.2654,Mudflow,Monsoon Torrential Rain,2022-07-05,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0011,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,South West Khasi Hills,25.3012,91.579,Debris Avalanche,Mawsynram Precipitation Spurt,2022-06-16,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0012,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,West Garo Hills,25.5142,90.2215,Rotational Slide,Tura Peak Runoff Saturation,2022-06-21,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0013,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,West Garo Hills,25.562,90.2541,Rockfall,Steep Gneissic Joint Failure,2022-06-22,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0014,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Jaintia Hills,25.318,92.3512,Debris Flow,NH-06 Rat-Hole Seepage Weakening,2022-06-25,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0015,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,West Jaintia Hills,25.431,92.184,Cut Slope Collapse,Myntdu Gorge Bank Erosion,2022-07-08,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0016,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.265,91.721,Debris Flow,Extreme Cloudburst,2023-06-14,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0017,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,East Khasi Hills,25.3345,91.735,Rockslide,Escarpment Overhang Cleavage,2023-06-16,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0018,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,Ri-Bhoi,25.712,91.895,Mudslide,Heavy Rainfall Infiltration,2023-07-10,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0019,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,West Garo Hills,25.489,90.21,Debris Flow,Rongram River Bank Collapse,2023-07-22,SOURCE_CONFIRMED,OBSERVED
+MEGH_GLC_0020,LS_MEGH,NASA GLC / GSI NLSM,Open Access,Meghalaya,South West Khasi Hills,25.289,91.452,Mudflow,Continuous Monsoon Downpour,2023-08-04,SOURCE_CONFIRMED,OBSERVED

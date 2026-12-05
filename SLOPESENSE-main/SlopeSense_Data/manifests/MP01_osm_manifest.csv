@@ -1,0 +1,4 @@
+layer,count,file,downloaded_at
+critical_facilities,66,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\raw\infrastructure\sikkim_critical_facilities.geojson,2026-10-18T16:54:21.472400
+settlements,106,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\raw\settlements\sikkim_settlements.geojson,2026-10-18T16:54:21.472400
+roads,4017,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\raw\roads\sikkim_roads.geojson,2026-10-18T16:54:21.472400

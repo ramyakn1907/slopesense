@@ -1,0 +1,2 @@
+dataset_id,file,bytes,sha256,crs,bounds,min_elev_m,max_elev_m,date
+DM01,C:\Users\padma\Downloads\SlopeSense_Data\SlopeSense_Data\raw\dem\Copernicus_DSM_COG_10_N27_00_E088_00_DEM.tif,41974783,c4ef75c1130c2c7e8e81f6afac5acfb2255a3fec134fafbf8decf5a48980d82e,EPSG:4326,"BoundingBox(left=87.99986111111112, bottom=27.000138888888888, right=88.99986111111112, top=28.000138888888888)",183.0,8564.2939453125,2026-10-18

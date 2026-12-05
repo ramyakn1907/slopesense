@@ -1,0 +1,10 @@
+url,result
+https://catalog.data.nasa.gov,ConnectionError
+https://download.geofabrik.de/asia/india/north-eastern-zone.html,200
+https://bhuvan.nrsc.gov.in,200
+https://catalogue.dataspace.copernicus.eu/odata/v1/Products?$top=1,200
+https://earth-search.aws.element84.com/v1,200
+https://planetarycomputer.microsoft.com/api/stac/v1,200
+https://cmr.earthdata.nasa.gov/search/collections.json?short_name=GPM_3IMERGDF,200
+https://imdpune.gov.in,200
+https://zenodo.org,200
